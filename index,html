@@ -1,9 +1,197 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simia™ - Official Game Site</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- AOS (Animate On Scroll) Library CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <style>
+    /* Custom Theme Colors matching the image */
+    :root {
+      --brand-blue: #00b0f0;
+      --brand-dark: #0a192f;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--brand-dark);
+      color: #ffffff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    /* Custom Gradient Backgrounds */
+    .bg-brand-gradient {
+      background: radial-gradient(circle at center, #00d2ff 0%, #0084c8 100%);
+    }
+
+    .hero-bg {
+      background: linear-gradient(180deg, rgba(10, 25, 47, 0.4) 0%, rgba(10, 25, 47, 1) 100%), 
+                  radial-gradient(circle at 50% 30%, #00b0f0 0%, #0a192f 70%);
+    }
+  </style>
 </head>
-<body>
-    <h1>Hello, World!</h1>
+<body class="overflow-x-hidden">
+
+  <!-- Navigation Bar -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-cyan-500/20">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <!-- Logo SVG inspired by uploaded image -->
+        <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center p-2 shadow-lg shadow-cyan-500/30">
+          <svg viewBox="0 0 100 100" fill="white" class="w-full h-full">
+            <path d="M30,90 C15,90 10,75 10,60 C10,35 25,10 40,10 C48,10 50,25 45,40 C55,20 70,10 80,20 C90,30 80,50 65,55 C80,55 90,65 85,80 C80,92 60,90 30,90 Z" />
+          </svg>
+        </div>
+        <span class="text-2xl font-black tracking-wider text-white">SIMIA<span class="text-cyan-400">™</span></span>
+      </div>
+
+      <div class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide text-gray-300">
+        <a href="#about" class="hover:text-cyan-400 transition-colors">ABOUT</a>
+        <a href="#features" class="hover:text-cyan-400 transition-colors">FEATURES</a>
+        <a href="#community" class="hover:text-cyan-400 transition-colors">COMMUNITY</a>
+      </div>
+
+      <a href="#play" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 px-6 py-2.5 rounded-full font-bold shadow-lg shadow-cyan-500/40 hover:scale-105 transition-all duration-200">
+        PLAY NOW
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center justify-center pt-24 px-6 relative">
+    <div class="max-w-4xl mx-auto text-center z-10" data-aos="fade-up" data-aos-duration="1000">
+      
+      <!-- Main Icon Display -->
+      <div class="w-32 h-32 mx-auto mb-8 rounded-3xl bg-brand-gradient p-6 shadow-2xl shadow-cyan-500/50 flex items-center justify-center transform hover:scale-110 transition-transform duration-300">
+        <svg viewBox="0 0 100 100" fill="white" class="w-full h-full drop-shadow-md">
+          <path d="M30,90 C15,90 10,75 10,60 C10,35 25,10 40,10 C48,10 50,25 45,40 C55,20 70,10 80,20 C90,30 80,50 65,55 C80,55 90,65 85,80 C80,92 60,90 30,90 Z" />
+        </svg>
+      </div>
+
+      <h1 class="text-6xl md:text-8xl font-black tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white via-cyan-200 to-cyan-400">
+        WELCOME TO SIMIA™
+      </h1>
+      
+      <p class="text-lg md:text-2xl text-cyan-100/80 mb-10 max-w-2xl mx-auto leading-relaxed">
+        Swing, climb, and leap into the ultimate physics-driven multiplayer experience. Master your agility and dominate the arena.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="#play" class="w-full sm:w-auto bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-black px-8 py-4 rounded-xl text-lg shadow-xl shadow-cyan-500/30 hover:scale-105 transition-all">
+          GET STARTED
+        </a>
+        <a href="#about" class="w-full sm:w-auto bg-slate-800/80 hover:bg-slate-700 text-white font-bold px-8 py-4 rounded-xl text-lg border border-cyan-500/30 hover:scale-105 transition-all">
+          LEARN MORE
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 px-6 bg-slate-900/50">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div data-aos="fade-right" data-aos-duration="1000">
+        <span class="text-cyan-400 font-bold tracking-widest text-sm uppercase">Next-Gen Gameplay</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-2 mb-6">Designed For Speed & Precision</h2>
+        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+          Simia™ introduces immersive movement mechanics built from the ground up. Fast-paced, intuitive, and highly competitive.
+        </p>
+        <ul class="space-y-3 text-gray-300">
+          <li class="flex items-center gap-3">
+            <span class="text-cyan-400 font-bold">✓</span> Advanced arm-based movement
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-cyan-400 font-bold">✓</span> Real-time multiplayer arenas
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-cyan-400 font-bold">✓</span> Full avatar customization
+          </li>
+        </ul>
+      </div>
+      <div class="bg-gradient-to-tr from-cyan-500/20 to-blue-600/20 p-8 rounded-3xl border border-cyan-500/30 relative" data-aos="fade-left" data-aos-duration="1000">
+        <div class="aspect-video bg-slate-950 rounded-2xl flex items-center justify-center border border-cyan-500/20 shadow-inner">
+          <p class="text-cyan-400/60 font-medium">[ Game Teaser / Gameplay Video ]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section id="features" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-4xl md:text-5xl font-black mb-4">GAME FEATURES</h2>
+        <p class="text-cyan-200/70 text-lg">Everything you need to experience the high-flying action.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-slate-900 border border-cyan-500/20 p-8 rounded-2xl hover:border-cyan-400/60 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center font-bold text-2xl mb-6">01</div>
+          <h3 class="text-xl font-bold mb-3">Fluid Movement</h3>
+          <p class="text-gray-400">Master precise physics to momentum-jump across maps at insane speeds.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-slate-900 border border-cyan-500/20 p-8 rounded-2xl hover:border-cyan-400/60 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center font-bold text-2xl mb-6">02</div>
+          <h3 class="text-xl font-bold mb-3">Global Lobby</h3>
+          <p class="text-gray-400">Join custom rooms, play tag, or compete in obstacle courses with friends worldwide.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-slate-900 border border-cyan-500/20 p-8 rounded-2xl hover:border-cyan-400/60 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-12 h-12 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center font-bold text-2xl mb-6">03</div>
+          <h3 class="text-xl font-bold mb-3">Custom Cosmetics</h3>
+          <p class="text-gray-400">Unlock unique skins, badges, and accessories to stand out in the trees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="play" class="py-20 px-6 bg-brand-gradient text-slate-950">
+    <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+      <h2 class="text-4xl md:text-6xl font-black mb-6">READY TO JOIN SIMIA™?</h2>
+      <p class="text-slate-900 font-medium text-xl mb-8 max-w-xl mx-auto">
+        Download the latest build today and start swinging.
+      </p>
+      <button class="bg-slate-950 text-white hover:bg-slate-900 font-bold px-10 py-5 rounded-2xl text-xl shadow-2xl hover:scale-105 transition-all">
+        DOWNLOAD NOW
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="community" class="py-12 px-6 border-t border-slate-800 text-center text-gray-500 text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>© 2026 Simia™. All rights reserved.</p>
+      <div class="flex space-x-6">
+        <a href="#" class="hover:text-cyan-400 transition-colors">Discord</a>
+        <a href="#" class="hover:text-cyan-400 transition-colors">Twitter/X</a>
+        <a href="#" class="hover:text-cyan-400 transition-colors">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS (Animate On Scroll) Library JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize scrolling animations
+    AOS.init({
+      once: true,
+      duration: 800,
+      easing: 'ease-out-cubic',
+    });
+  </script>
 </body>
 </html>
