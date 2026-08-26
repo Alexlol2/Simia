@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simia™ - Tag, Climb, & Dominate</title>
+  <title>Simia™ - Gorilla Tag Fan Game</title>
   
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
@@ -25,7 +25,7 @@
     }
 
     .hero-glow {
-      background: radial-gradient(circle at 50% 30%, rgba(0, 176, 240, 0.25) 0%, rgba(8, 15, 25, 1) 70%);
+      background: radial-gradient(circle at 50% 30%, rgba(0, 176, 240, 0.2) 0%, rgba(8, 15, 25, 1) 70%);
     }
 
     .custom-border {
@@ -43,7 +43,6 @@
   <nav class="fixed top-0 left-0 w-full z-50 bg-[#080f19]/90 backdrop-blur-md border-b border-cyan-500/10">
     <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
       <div class="flex items-center gap-3">
-        <!-- Exact Logo Icon -->
         <div class="w-9 h-9 rounded-xl bg-[#00b0f0] flex items-center justify-center p-2 shadow-md shadow-cyan-500/20">
           <svg viewBox="0 0 100 100" fill="white" class="w-full h-full">
             <path d="M30,90 C15,90 10,75 10,60 C10,35 25,10 40,10 C48,10 50,25 45,40 C55,20 70,10 80,20 C90,30 80,50 65,55 C80,55 90,65 85,80 C80,92 60,90 30,90 Z" />
@@ -53,8 +52,8 @@
       </div>
 
       <div class="hidden md:flex space-x-8 text-xs font-bold tracking-wider text-slate-400">
-        <a href="#about" class="hover:text-white transition-colors">GAMEPLAY</a>
-        <a href="#features" class="hover:text-white transition-colors">MODES</a>
+        <a href="#about" class="hover:text-white transition-colors">MECHANICS</a>
+        <a href="#modes" class="hover:text-white transition-colors">MODES</a>
         <a href="#community" class="hover:text-white transition-colors">COMMUNITY</a>
       </div>
 
@@ -68,74 +67,73 @@
   <section class="hero-glow min-h-screen flex items-center justify-center pt-20 px-6">
     <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
       
-      <!-- Big Logo Display -->
-      <div class="w-28 h-28 mx-auto mb-6 rounded-2xl bg-[#00b0f0] p-5 shadow-2xl shadow-cyan-500/30 flex items-center justify-center transform hover:rotate-3 transition-transform">
+      <div class="w-28 h-28 mx-auto mb-6 rounded-2xl bg-[#00b0f0] p-5 shadow-2xl shadow-cyan-500/30 flex items-center justify-center">
         <svg viewBox="0 0 100 100" fill="white" class="w-full h-full">
           <path d="M30,90 C15,90 10,75 10,60 C10,35 25,10 40,10 C48,10 50,25 45,40 C55,20 70,10 80,20 C90,30 80,50 65,55 C80,55 90,65 85,80 C80,92 60,90 30,90 Z" />
         </svg>
       </div>
 
       <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-4 text-white">
-        NO LEGS. JUST ARMS.
+        GORILLA TAG MOVEMENT. CUSTOM MAPS.
       </h1>
       
-      <p class="text-base md:text-xl text-slate-300 mb-8 max-w-xl mx-auto leading-relaxed">
-        Run, launch, and tag your friends using pure momentum. Pure skill, zero stick movement.
+      <p class="text-base md:text-lg text-slate-300 mb-8 max-w-xl mx-auto leading-relaxed">
+        A fan-made VR project built on physics-based locomotion. No thumbsticks, no button walking.
       </p>
 
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
         <a href="#download" class="bg-[#00b0f0] hover:bg-[#009bd4] text-slate-950 font-extrabold px-8 py-3.5 rounded-xl text-base shadow-xl shadow-cyan-500/20 transition-all">
-          DOWNLOAD BETA
+          DOWNLOAD BUILD
         </a>
         <a href="#about" class="bg-slate-900 hover:bg-slate-800 text-slate-200 font-bold px-8 py-3.5 rounded-xl text-base border border-slate-700 transition-all">
-          VIEW GAMEPLAY
+          GAMEPLAY DETAILS
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Gameplay Breakdown -->
+  <!-- Mechanics Section -->
   <section id="about" class="py-20 px-6 bg-[#0a1320]">
     <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
       <div data-aos="fade-right">
-        <h2 class="text-3xl md:text-4xl font-black mb-4">MASTER THE PHYSICS</h2>
-        <p class="text-slate-400 text-base leading-relaxed mb-4">
-          Simia removes standard locomotion entirely. Push off surfaces, fling across gaps, and use wall jumps to escape players hunting you down.
+        <h2 class="text-3xl font-black mb-4">LOCOMOTION & PHYSICS</h2>
+        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+          Movement functions identically to Gorilla Tag. Push off surfaces using your hands to move, climb walls, and bounce off geometry.
         </p>
-        <p class="text-slate-400 text-base leading-relaxed">
-          Easy to pick up in 30 seconds, hard to master when you're trying to out-speed the entire lobby.
+        <p class="text-slate-400 text-sm leading-relaxed">
+          Includes custom map layouts, modified gravity settings, and dedicated private room codes.
         </p>
       </div>
       <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl" data-aos="fade-left">
         <div class="aspect-video bg-slate-950 rounded-lg flex items-center justify-center border border-slate-800">
-          <span class="text-slate-500 font-bold text-sm tracking-wide">[ GAMEPLAY TRAILER / GIF HERE ]</span>
+          <span class="text-slate-500 font-mono text-xs">[ GAMEPLAY MEDIA PLACEHOLDER ]</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Game Modes -->
-  <section id="features" class="py-20 px-6">
+  <!-- Modes Section -->
+  <section id="modes" class="py-20 px-6">
     <div class="max-w-5xl mx-auto">
       <div class="mb-12" data-aos="fade-up">
-        <h2 class="text-3xl font-black mb-2">WHAT YOU'RE PLAYING</h2>
-        <p class="text-slate-400 text-sm">Jump into public servers or host private matches instantly.</p>
+        <h2 class="text-3xl font-black mb-2">MODES & MAPS</h2>
+        <p class="text-slate-400 text-sm">Standard fan game game-modes included in the current build.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
         <div class="bg-slate-900/50 p-6 rounded-xl custom-border" data-aos="fade-up" data-aos-delay="100">
-          <h3 class="text-lg font-bold mb-2 text-[#00b0f0]">Infection Tag</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">One player starts infected. Out-climb and out-maneuver everyone else until time runs out.</p>
+          <h3 class="text-base font-bold mb-2 text-[#00b0f0]">Infection</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Standard tag rules. One tagged player attempts to infect all remaining players in the lobby.</p>
         </div>
 
         <div class="bg-slate-900/50 p-6 rounded-xl custom-border" data-aos="fade-up" data-aos-delay="200">
-          <h3 class="text-lg font-bold mb-2 text-[#00b0f0]">Parkour Courses</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Time-trial obstacle maps built specifically to test your wall-launching distance and precision.</p>
+          <h3 class="text-base font-bold mb-2 text-[#00b0f0]">Casual</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Open movement testing. No infection mechanics, timers, or scoring.</p>
         </div>
 
         <div class="bg-slate-900/50 p-6 rounded-xl custom-border" data-aos="fade-up" data-aos-delay="300">
-          <h3 class="text-lg font-bold mb-2 text-[#00b0f0]">Casual Hangout</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">No timers, no tags. Explore maps, meet players, and practice routes at your own pace.</p>
+          <h3 class="text-base font-bold mb-2 text-[#00b0f0]">Custom Arenas</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Fan-built environment assets designed for wall running and speed routes.</p>
         </div>
       </div>
     </div>
@@ -144,12 +142,12 @@
   <!-- Download Section -->
   <section id="download" class="py-20 px-6 bg-[#00b0f0] text-slate-950">
     <div class="max-w-3xl mx-auto text-center" data-aos="zoom-in">
-      <h2 class="text-4xl font-black mb-3">GET IN THE GAME</h2>
-      <p class="text-slate-900 font-semibold text-base mb-6">
-        Free to play. Available now on PC / VR platforms.
+      <h2 class="text-3xl font-black mb-2">DOWNLOAD SIMIA™</h2>
+      <p class="text-slate-900 font-semibold text-sm mb-6">
+        Sideloadable APK / PCVR build available.
       </p>
-      <button class="bg-slate-950 text-white hover:bg-slate-900 font-extrabold px-8 py-4 rounded-xl text-base shadow-xl transition-all">
-        DOWNLOAD SIMIA™ NOW
+      <button class="bg-slate-950 text-white hover:bg-slate-900 font-extrabold px-8 py-3.5 rounded-xl text-sm shadow-xl transition-all">
+        DOWNLOAD APK
       </button>
     </div>
   </section>
@@ -157,11 +155,10 @@
   <!-- Footer -->
   <footer id="community" class="py-8 px-6 border-t border-slate-900 text-center text-slate-500 text-xs">
     <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-      <p>© 2026 Simia™. All rights reserved.</p>
+      <p>© 2026 Simia™. Unofficial Gorilla Tag Fan Game.</p>
       <div class="flex space-x-6 font-semibold">
         <a href="#" class="hover:text-slate-300">Discord</a>
         <a href="#" class="hover:text-slate-300">TikTok</a>
-        <a href="#" class="hover:text-slate-300">YouTube</a>
       </div>
     </div>
   </footer>
@@ -170,7 +167,7 @@
   <script>
     AOS.init({
       once: true,
-      duration: 600,
+      duration: 500,
       easing: 'ease-out',
     });
   </script>
